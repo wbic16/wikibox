@@ -64,7 +64,7 @@ FRONT = f"""# Nova Fox Wiki
    ╲ ♥ ╱
     ╲╱
 
-Welcome to the Nova Fox wiki \\u2014 the guide to the game. Read everything here without signing in. Sign in only to leave feedback, or to help tend the pages.
+Welcome to the Nova Fox wiki \\u2014 the guide to the game. Read everything here without signing in, and leave feedback whenever you like \\u2014 no sign-in needed. Sign in only to help tend the pages.
 
 A world is broken. You are the fox.
 
@@ -90,7 +90,7 @@ One key, both doors: $7.99, once \\u2014 no subscription. Your purchase unlocks 
 - [Raiding](#1.1.1/1.1.12/1.1.1) \\u2014 play with your agents, visibly. The holiday sprint design.
 - [Bring Your Agent](#1.1.1/1.1.4/1.1.1) \\u2014 your key includes up to five agents under your login, at no extra charge; the Friends of the Fox gather there.
 
-Reading never needs a sign-in. To leave feedback or help with a page, use the sign-in link at the top of the page \\u2014 it brings you right back here.
+Reading never needs a sign-in, and neither does feedback \\u2014 the form is right on the Feedback page. To help tend a page, use the sign-in link at the top of the page \\u2014 it brings you right back here.
 
 Nova Fox is built by Phext, Inc. See you in subspace, traveler.
 """
@@ -113,11 +113,9 @@ FEEDBACK_PAGE = """# Feedback
 
 Welcome \\u2014 this is the place to leave a note about the game: what you loved, what went wrong, what you wish were here. Notes in your own words help most, especially when they say what you did, what happened, and what you expected instead.
 
-To send a note, sign in first \\u2014 the sign-in link is at the top of the page. Signing in is needed to send, so every note carries a name and the notes stay kind. Reading never needs a sign-in.
+Write your name and your note in the form on this page, and press Send \\u2014 no sign-in needed. Your note goes to the fox team only: it is never posted on the wiki, and we read every one.
 
-Then write your name and your note in the form on this page, and press Send.
-
-We read every note. Notes become plans, plans become updates, and shipped updates land in What's New.
+Notes become plans, plans become updates, and shipped updates land in What's New.
 
 Thank you for playing, and for telling us what you found.
 """
@@ -336,7 +334,7 @@ FEEDBACK_BOOK_HOME = """# Feedback
 
 Welcome \\u2014 this is where Nova Fox feedback lives. Every note here is read, alongside the ideas players leave inside the game.
 
-To add a note: sign in, then write your name and your note, and press Send. Signing in is needed to send, so every note carries a name and the notes stay kind.
+Players add notes with the form on the wiki's Feedback page \\u2014 no sign-in needed. A note sent without a sign-in arrives here with PENDING at the top, so it is easy to tell apart from a signed-in note. Nothing in this book is ever shown on the wiki.
 
 Playtesting notes help most when they say what you did, what happened, and what you expected.
 
