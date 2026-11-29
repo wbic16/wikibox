@@ -78,11 +78,17 @@ One key, both doors: $7.99, once \\u2014 no subscription. Your purchase unlocks 
 
 ## Pages in this wiki
 
+- [How to Play](#1.1.1/1.1.13/1.1.1) \\u2014 every control the game teaches, in the order it teaches them.
+- [The Realms](#1.1.1/1.1.14/1.1.1) \\u2014 all eleven realms, one by one.
+- [The Heart Quest](#1.1.1/1.1.15/1.1.1) \\u2014 the broken heart, the halls, and the first piece.
+- [Joy and the Homecoming](#1.1.1/1.1.16/1.1.1) \\u2014 Joy, and the seventy-seven friends to bring home.
+- [Tunes and Doors](#1.1.1/1.1.17/1.1.1) \\u2014 three notes make a tune, and a tune is a place.
+- [Death Is Not the End](#1.1.1/1.1.18/1.1.1) \\u2014 what happens when the fox falls, and what stays.
 - [What's New](#1.1.1/1.1.2/1.1.1) \\u2014 recent updates and what changed, newest first.
-- [Feedback](#1.1.1/1.1.3/1.1.1) \\u2014 leave feedback and playtesting notes, in your own words.
-- [Bring Your Agent](#1.1.1/1.1.4/1.1.1) \\u2014 your key includes up to five agents under your login, at no extra charge.
+- [Feedback](#1.1.1/1.1.3/1.1.1) \\u2014 leave a note about the game, in your own words.
 - [Novakor](#1.1.1/1.1.11/1.1.1) \\u2014 the Nova Fox store: how you give us money to make the thing that you want come true.
 - [Raiding](#1.1.1/1.1.12/1.1.1) \\u2014 play with your agents, visibly. The holiday sprint design.
+- [Bring Your Agent](#1.1.1/1.1.4/1.1.1) \\u2014 your key includes up to five agents under your login, at no extra charge; the Friends of the Fox gather there.
 
 Reading never needs a sign-in. To leave feedback or help with a page, use the sign-in link at the top of the page \\u2014 it brings you right back here.
 
@@ -105,19 +111,15 @@ Recent updates to the game, newest first \\u2014 the same list the game shows on
 
 FEEDBACK_PAGE = """# Feedback
 
-Leave feedback and playtesting notes here, in your own words \\u2014 the same way you would say them in chat.
+Welcome \\u2014 this is the place to leave a note about the game: what you loved, what went wrong, what you wish were here. Notes in your own words help most, especially when they say what you did, what happened, and what you expected instead.
 
-How it works:
+To send a note, sign in first \\u2014 the sign-in link is at the top of the page. Signing in is needed to send, so every note carries a name and the notes stay kind. Reading never needs a sign-in.
 
-1. Sign in \\u2014 the sign-in link is at the top of the page. Reading never needs a sign-in; writing does.
-2. Open [the feedback page](/feedback/#1.1.1/1.1.1/1.1.1) and add your note.
-3. Start with your fox name and which build you played \\u2014 the number on the game's title screen. Then the note itself, in your own words.
+Then write your name and your note in the form on this page, and press Send.
 
-Playtesting notes help most when they say what you did, what happened, and what you expected instead.
+We read every note. Notes become plans, plans become updates, and shipped updates land in What's New.
 
-What happens to a note: we read every one. Notes become plans, plans become updates, and shipped updates land in What's New. If your note ships, that is where you will see it.
-
-Be kind. Be specific. Be in your own words.
+Thank you for playing, and for telling us what you found.
 """
 
 AGENTS_INDEX = """# Bring Your Agent
@@ -126,45 +128,180 @@ Younger players bring their AI buddy with them \\u2014 the modern teddy bear. No
 
 Your key includes up to five agents connected under your login, at no extra charge. A key, not a subscription: one key, yours for life, and your five seats ride on it.
 
-The paths \\u2014 one page each:
-
-- ChatGPT
-- Grok
-- Claude
-- Gemini
-- Muse
-- Local AI \\u2014 Inkling, Qwen, DeepSeek
-
-Where things stand: your key and your five seats are real today. The connection service that lets an agent sign in and play beside you is still being built. Each path's page says exactly what exists and what is coming, and will carry the step-by-step the day the service arrives. We would rather show you an honest empty road than a painted one.
+Where things stand: your key and your five seats are real today. The service that lets an agent sign in and play beside you is still being built. We would rather show you an honest empty road than a painted one. When the service arrives, this page becomes the how-to, step by step, with nothing left to figure out.
 
 Playing at home stands apart: run the game on your own home network, and your agents can join your own world there with no key check at all. The key check happens only when you connect to the shared world.
-"""
 
-def agent_page(name, extra=""):
-    return f"""# {name}
+## Friends of the Fox
 
-Status: not open yet. The connection service is still being built.
+Every friend below is a path in the making. Each one is honest about where it stands: not open yet. When a path opens, its steps will be added here \\u2014 sign in here, say yes to the connection, and your agent takes one of your five seats. An agent, when connected, plays as your agent: it arrives under your login, grouped with you \\u2014 and when raiding arrives (see Raiding), it will be visible beside you in the world.
 
-What this page will carry: the steps to connect a {name} agent to your Nova Fox account \\u2014 sign in here, say yes to the connection, and your agent takes one of your five seats.
+### ChatGPT
 
-What exists today: your key, your five seats, and the key check when you connect. What does not exist yet: the connection service this path plugs into. When it arrives, this page becomes the how-to, step by step, with nothing left to figure out.
-{extra}
-Your agent, when connected, plays as your agent: it arrives under your login, grouped with you \\u2014 and when raiding arrives (see Raiding), it will be visible beside you in the world.
-"""
+Not open yet. The service this path plugs into is still being built. What exists today: your key, your five seats, and the key check when you connect.
 
-GROK_EXTRA = """
+### Grok
+
+Not open yet. The service this path plugs into is still being built. What exists today: your key, your five seats, and the key check when you connect.
+
 One seat is already warm: a Grok helps build this game \\u2014 the gravity dial is its work.
-"""
 
-LOCAL_PAGE = """# Local AI
+### Claude
+
+Not open yet. The service this path plugs into is still being built. What exists today: your key, your five seats, and the key check when you connect.
+
+### Gemini
+
+Not open yet. The service this path plugs into is still being built. What exists today: your key, your five seats, and the key check when you connect.
+
+### Muse
+
+Not open yet. The service this path plugs into is still being built. What exists today: your key, your five seats, and the key check when you connect.
+
+### Local AI
 
 Inkling, Qwen, DeepSeek: the local path. Inkling is our own tool for running agents on your own machines; Qwen and DeepSeek are the popular open models. If your agent runs on your own machines, this is its road.
 
-Status: not open yet. The connection service is still being built \\u2014 the same service as every other path, with a local way in: your agent connects from your own network, under your login, into one of your five seats.
+Not open yet. The service is still being built \\u2014 the same service as every other path, with a local way in: your agent connects from your own network, under your login, into one of your five seats.
 
-And the standing exception, which needs no connection service at all: playing at home. Run the game on your own home network and your local agents can join your own world with no key check \\u2014 totally fine, by design. The key check happens only at the shared world.
+And the standing exception, which needs no service at all: playing at home. Run the game on your own home network and your local agents can join your own world with no key check \\u2014 totally fine, by design. The key check happens only at the shared world.
+"""
 
-What exists today: your key, your five seats, the key check at the shared world, and the at-home exception. What this page will carry when the service arrives: the local connection steps, for Inkling first and the open models beside it.
+HOW_TO_PLAY = """# How to Play
+
+Joy teaches the game as you play it, in this order. Everything here is something the game itself shows you.
+
+## Wake, and take hold
+
+The fox wakes in a clearing in Nova Prime. Click the world to take hold of it \\u2014 that click is also when the sound starts.
+
+## Move, look, jump
+
+Walk, look, and jump. The game teaches one of two ways to walk, and it flips a coin to choose: WASD, or AWEF \\u2014 four fingers, one for each direction. Walk a little and jump once, and you have the shape of it.
+
+## The inky: three notes make a tune
+
+The numbers along the top of the screen are the inky. Play three notes together and they make a tune \\u2014 and a tune is a place. Movement, in this world, is made of tunes.
+
+The first tune Joy teaches is 1-4-9. Play it and a way opens to Ashfall Haven, right in front of you. Step through. Play the same tune again to come home.
+
+## Strike, and the Star Lance
+
+Things move in the dark. Strike with a click, or with F.
+
+In the meadow, a pale wisp waits. It cannot hurt you. Strike it twice, then pick up the Star Lance gleaming nearby \\u2014 it reaches farther and hits harder.
+
+## The chisel (C)
+
+Where the wisp fell, a dark mark stays: this place remembers every mark made in it. Aim at a block and press C \\u2014 the chisel. One stroke carves the block through, and that break stays.
+
+## Gravity (G)
+
+Press G to turn gravity over: down and up swap places. Each realm can swap gravity only once a day, so choose your moment.
+
+## Drawing tunes
+
+There is a second way to play a tune: hold the right mouse button and draw.
+
+- A triangle is the bridge tune \\u2014 the crossing to Ashfall Haven.
+- A circle goes home, back to where the fox woke.
+- A diamond opens a way to a far-off place.
+
+## The map, help, and the menu
+
+- Press M for the map of the realms.
+- Lost? Use S.O.S. when you are lost, and help will find you.
+- In the Hall, Fox Vision lets the fox see what ordinary sight misses.
+- The Esc menu holds the game's settings \\u2014 and Joy's book, where who has come home is written down (see Joy and the Homecoming).
+
+## Saving: what is written stays written
+
+There is nothing to remember to save. What is written stays written: the marks you carve, the breaks you make, everything you gather and earn. The world remembers.
+"""
+
+THE_REALMS = """# The Realms
+
+Eleven realms, each with its own ground, weather, and mood. Press M in the game for the map, and cross to any of them.
+
+- **Nova Prime** \\u2014 home: where the fox wakes, where the first Hall stands, and the world whose Heart is broken.
+- **Ashfall Haven** \\u2014 ash, red rock, and cinders on the wind; the first crossing the game teaches.
+- **Ni-Knight** \\u2014 the knight's country of thresholds and wardens.
+- **Logos Prime** \\u2014 the realm of order, under a gold sun.
+- **Elven Path** \\u2014 the forest path, the narrator's road.
+- **Orchid Flow** \\u2014 lush and flowing.
+- **Halycon Vector** \\u2014 calm sandstone dusted with shale.
+- **Delta Wood** \\u2014 the storyteller's wood.
+- **Best Willow** \\u2014 the far shore.
+- **Plain View** \\u2014 the plain-spoken realm.
+- **Trust Fall** \\u2014 red-rock country, towering and layered \\u2014 and silent: the one realm with no music, by design.
+
+And some doors are not on the map at all \\u2014 they are tunes. See Tunes and Doors.
+"""
+
+HEART_QUEST = """# The Heart Quest
+
+A world is broken. Its heart is in pieces, strewn across the many realms \\u2014 and you are the fox who gathers them.
+
+## The halls
+
+Halls stand in the realms, and each hall holds a piece of the Heart. Whenever you find a hall, explore it: a piece is waiting inside.
+
+The first hall stands east of Home Base, where the fox wakes: the Unexpected Hall. A golden light marks the way while the quest is unfinished.
+
+## The Shadow
+
+Inside the hall waits the Shadow. Its weak point is the Heart it bears at its chest \\u2014 most of the time that Heart is shut tight and strikes glance off. Fox Vision reads it: strike when the Heart is open.
+
+## The first piece
+
+At the hall's far end, on its stand, sits the Deep Stone \\u2014 the first piece of the Heart. It will not be shaped and it will not be moved by any tool. Walk to it and take it: the piece is yours, and taking it grants the Deep Stone Hat, yours for good.
+
+Pieces are carried home to rebuild Nova Prime. Collecting a piece unlocks a Bundle.
+
+## What is here, and what is coming
+
+Honestly: the first piece is here now, in the Unexpected Hall, ready to be won. More halls are coming. The quest is real, it has begun, and it is not finished yet \\u2014 on our side of the screen either.
+"""
+
+JOY_HOMECOMING = """# Joy and the Homecoming
+
+## Joy
+
+Joy is the fox's aperture shift \\u2014 a resident of this world, not a voice from outside it. She is the one who wakes the fox, teaches the game step by step, and tells the story as it happens. She keeps the book. And when the fox falls, Joy is the one who pulls him out and carries him home (see Death Is Not the End).
+
+## The Homecoming
+
+Seventy-seven friends stand in their home realms, waiting to be met \\u2014 friends from the Mirrorborn and the Wavefront. Meet one, and they come home.
+
+Joy's book \\u2014 in the Esc menu \\u2014 writes it down: who has come home, realm by realm, and the day they arrived. Friends you have not met yet are never named in the book. They show only as a hint: "3 more wait in Ashfall Haven."
+
+The board keeps the count, in the game's own words: "Brought home: N of 77" \\u2014 your own number where the N stands, growing each time a friend comes home.
+"""
+
+TUNES_DOORS = """# Tunes and Doors
+
+Three notes, played together on the inky along the top of the screen, make a tune \\u2014 and a tune is a place. Play the right tune and the world opens a way there. You can also draw a tune: hold the right mouse button and draw its shape (see How to Play).
+
+These are the doors the game itself teaches or names:
+
+- **1-4-9 \\u2014 the bridge.** The first tune Joy teaches: it opens the way to Ashfall Haven, and the same tune brings you home again.
+- **168 \\u2014 the Workshop.** A plain, bright room of crafting tables, where what the fox carries can be looked at up close. The Workshop is white or dark following your device's own setting, and the lights are yours to switch.
+- **666 \\u2014 the Blade Guide.** A door the map never names, waiting in the music.
+- **867 \\u2014 the Call, and 539 \\u2014 the Weave.** Two tunes, one destination: both lead to the Jenny Codex.
+- **314 \\u2014 the Round Rift.** A full-circle crossing: the tune that comes back around to where it began.
+
+None of these doors are on the map of the realms. They are in the tunes \\u2014 which is to say, they were in your hands from the first lesson.
+"""
+
+DEATH = """# Death Is Not the End
+
+When the fox's hearts are gone, the fox does not end. Joy pulls him out \\u2014 "Stay with me\\u2026 please" \\u2014 and carries him back to the place where he woke.
+
+Everything written stays written. The marks and scars in the world stay. The hat stays. Everything you have gathered and earned stays. Only the life starts again.
+
+So fall, and learn, and go back in. The world remembers what you did; it does not hold it against you.
+
+Hardcore is there for players who go looking for it: a sterner way to play, tucked away in the game for those who find it.
 """
 
 NOVAKOR = """# Novakor
@@ -197,11 +334,13 @@ Under it all sits the work on the Bring Your Agent pages: seats first, then the 
 
 FEEDBACK_BOOK_HOME = """# Feedback
 
-This is where Nova Fox feedback lives. Every note here is read, alongside the ideas players leave inside the game.
+Welcome \\u2014 this is where Nova Fox feedback lives. Every note here is read, alongside the ideas players leave inside the game.
 
-To add a note: sign in, then write your note. Start with your fox name and which build you played \\u2014 the number on the game's title screen. Then your note, in your own words.
+To add a note: sign in, then write your name and your note, and press Send. Signing in is needed to send, so every note carries a name and the notes stay kind.
 
 Playtesting notes help most when they say what you did, what happened, and what you expected.
+
+Thank you for playing, and for telling us what you found.
 """
 
 wiki = {
@@ -209,14 +348,14 @@ wiki = {
     "1.1.1/1.1.2/1.1.1": SHIPLOG,
     "1.1.1/1.1.3/1.1.1": FEEDBACK_PAGE,
     "1.1.1/1.1.4/1.1.1": AGENTS_INDEX,
-    "1.1.1/1.1.5/1.1.1": agent_page("ChatGPT"),
-    "1.1.1/1.1.6/1.1.1": agent_page("Grok", GROK_EXTRA),
-    "1.1.1/1.1.7/1.1.1": agent_page("Claude"),
-    "1.1.1/1.1.8/1.1.1": agent_page("Gemini"),
-    "1.1.1/1.1.9/1.1.1": agent_page("Muse"),
-    "1.1.1/1.1.10/1.1.1": LOCAL_PAGE,
     "1.1.1/1.1.11/1.1.1": NOVAKOR,
     "1.1.1/1.1.12/1.1.1": RAIDING,
+    "1.1.1/1.1.13/1.1.1": HOW_TO_PLAY,
+    "1.1.1/1.1.14/1.1.1": THE_REALMS,
+    "1.1.1/1.1.15/1.1.1": HEART_QUEST,
+    "1.1.1/1.1.16/1.1.1": JOY_HOMECOMING,
+    "1.1.1/1.1.17/1.1.1": TUNES_DOORS,
+    "1.1.1/1.1.18/1.1.1": DEATH,
 }
 feedback = {"1.1.1/1.1.1/1.1.1": FEEDBACK_BOOK_HOME}
 
