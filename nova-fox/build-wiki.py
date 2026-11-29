@@ -68,7 +68,7 @@ Welcome to the Nova Fox wiki \\u2014 the guide to the game. Read everything here
 
 A world is broken. You are the fox.
 
-![The Nova Fox heart — braided light, from exo-dreams](![image.jpg](/api/media/9.9.9/9.9.9/1.1.1))
+![A fox beneath the fractured Nova Heart — braided golden light in a deep-blue starfield](![nova-fox-front.webp](/api/media/9.9.9/9.9.9/1.1.1))
 
 Nova Fox is the story of a rescue: an entire world, broken, its heart strewn in pieces across the multiverse. You are the fox who gathers them. Every hall you clear returns a piece to Home Base. Every piece unlocks a Bundle. And Nova Prime rewards every recovery.
 

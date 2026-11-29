@@ -13,7 +13,7 @@ own `~/fox-phext-launch/` pattern.
   build), `data/wiki.phext` (the wiki book: front page, ship log,
   feedback page, agent paved paths, Novakor, raiding),
   `data/feedback.phext` (the feedback book the door writes into),
-  `src/` (content builder + the heart image), `oauth.env` (0600).
+  `src/` (content builder + the front image), `oauth.env` (0600).
 - Service: `nova-fox-wiki.service`, a wbic16 **user** service on
   127.0.0.1:8082 (linger is on; it starts at boot). Status:
   `systemctl --user status nova-fox-wiki`.
@@ -94,3 +94,4 @@ own `~/fox-phext-launch/` pattern.
 - UX standard (Will, 2026-11-27): the UI/UX is super simple — a newcomer lands, reads, and finds feedback and sign-in without learning the editor: few choices, plain words, the feedback door and sign-in unmissable from the front page.
 - No-tech standard (Will, 2026-11-27): a game wiki talks about the game, not the tech. Reader-facing pages carry no phext, scroll, coordinate, EE, SSO, dimension, or editor talk: sign-in is just "sign in," feedback is just "sign in, write your note," and the ship log is "What's New" in plain words. Version stamps and machinery live in the deploy record (this repo's history), never on the pages.
 - Imagery standard (Will, 2026-11-27): Nova Fox imagery matches the Gumroad listing — the same key art leads (the cover that heads the product page heads the wiki front page), and every image keeps the listing's all-ages adventure register: midnight blue, cyan, and orange-gold, polished fantasy art. An image that would not sit comfortably on the product page does not go on the wiki.
+- Front image (EE 1535, Will's instruction): the exo-dreams heart image that sat under "A world is broken. You are the fox." was removed from the front page, and a PG-13 replacement — a lone fox beneath the fractured Nova Heart, braided golden light in a deep-blue starfield, no people — was placed in the same slot (media 9.9.9/9.9.9/1.1.1, nova-fox-front.webp).

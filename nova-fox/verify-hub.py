@@ -72,8 +72,8 @@ H = {"x-csrf-token": csrf} if csrf else {}
 s, body, _ = req("GET", "/api/status")
 check("local: open file is wiki.phext", "wiki.phext" in str(json.loads(body).get("file", "")), body[:90])
 
-img = open(f"{ROOT}/nova-fox-heart.jpg", "rb").read()
-s, body, _ = req("POST", "/api/images", body=img, headers={**H, "Content-Type": "image/jpeg"})
+img = open(f"{ROOT}/nova-fox-front.webp", "rb").read()
+s, body, _ = req("POST", "/api/images", body=img, headers={**H, "Content-Type": "image/webp"})
 up = json.loads(body)
 ref = up.get("reference", "")
 check("local: image stored at 9.9.9/9.9.9/1.1.1", s == 200 and up.get("coordinate") == "9.9.9/9.9.9/1.1.1", body[:140])
@@ -82,9 +82,9 @@ s, body, _ = req("GET", "/api/scroll/1.1.1/1.1.1/1.1.1")
 front = json.loads(body).get("content", "")
 if ref and ref not in front:
     marker = "    ╲╱\n"
-    newfront = front.replace(marker, marker + f"\n![The Nova Fox heart — braided light, from exo-dreams]({ref})\n", 1)
+    newfront = front.replace(marker, marker + f"\n![A fox beneath the fractured Nova Heart — braided golden light in a deep-blue starfield]({ref})\n", 1)
     s, body, _ = req("POST", "/api/update", {"coordinate": "1.1.1/1.1.1/1.1.1", "content": newfront}, headers=H)
-    check("local: front scroll updated with heart", okj(body), body[:100])
+    check("local: front scroll updated with front image", okj(body), body[:100])
     s, body, _ = req("POST", "/api/save", "", headers=H)
     check("local: wiki saved", okj(body), body[:100])
 

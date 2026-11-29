@@ -21,9 +21,11 @@ service `nova-fox-wiki.service` (127.0.0.1:8082).
   per agent substrate of record, Novakor, raiding) and the
   feedback book seed (`feedback.phext`) at a given Exocortical
   Epoch.
-- `nova-fox-heart.jpg` — the front page's heart image (the
-  exo-dreams declaration, downscaled); uploaded into the book
-  through the editor's own image path at build time.
+- `nova-fox-front.webp` — the front page's image under "A world
+  is broken. You are the fox." (a fox beneath the fractured Nova
+  Heart); uploaded into the book through the editor's own image
+  path at build time. (Placed at EE 1535 on Will's instruction,
+  replacing the exo-dreams heart image, which was removed.)
 - `nova-fox-wiki.service` — the systemd user unit.
 - `oauth.env.example` — the instance environment shape (the live
   file stays on awsbox, mode 0600, never in git).
