@@ -113,7 +113,7 @@ FEEDBACK_PAGE = """# Feedback
 
 Welcome \\u2014 this is the place to leave a note about the game: what you loved, what went wrong, what you wish were here. Notes in your own words help most, especially when they say what you did, what happened, and what you expected instead.
 
-Write your name and your note in the form on this page, and press Send \\u2014 no sign-in needed. Your note goes to the fox team only: it is never posted on the wiki, and we read every one.
+Write your name and your note in the form on this page, and press Send \\u2014 no sign-in needed. Your note is posted under the form for everyone to see, and players can vote for the notes they like best. We read every one.
 
 Notes become plans, plans become updates, and shipped updates land in What's New.
 
@@ -334,7 +334,7 @@ FEEDBACK_BOOK_HOME = """# Feedback
 
 Welcome \\u2014 this is where Nova Fox feedback lives. Every note here is read, alongside the ideas players leave inside the game.
 
-Players add notes with the form on the wiki's Feedback page \\u2014 no sign-in needed. A note sent without a sign-in arrives here with PENDING at the top, so it is easy to tell apart from a signed-in note. Nothing in this book is ever shown on the wiki.
+Players add notes with the form on the wiki's Feedback page \\u2014 no sign-in needed. Each note is a scroll in this book. A post is a scroll whose first line is PUBLIC; its second line is its vote count. Change PUBLIC to PULLED to take a post off the page \\u2014 the note stays in this book. Scrolls marked PENDING, and scrolls carrying no flag, are private and never appear on the page.
 
 Playtesting notes help most when they say what you did, what happened, and what you expected.
 
