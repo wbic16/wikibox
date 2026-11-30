@@ -451,6 +451,8 @@ Crafting tables stand around the waking point. Use one, and it shows you the mat
 The Workshop is becoming the game's laboratory: the place where experiments are run in the open, with the game's own tools, on the game's own ground. The first science it will host is the chemistry of blocks (see The Chemistry of Blocks) — blocks arranged, monsters and foxes standing by, a shaping tried, and the result written down where it can be read again.
 
 That work is being shaped now. The room is ready; the experiments are coming.
+
+The benches will also make things, in time. The first crafted item already has its name: the **flux capacitor**, made at these tables. What it will take to make, and what it will do, are still being shaped — this page will say, when they are settled.
 """
 
 ATLAS_PAGE = """# The Atlas
