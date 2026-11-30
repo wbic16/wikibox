@@ -166,7 +166,7 @@ def main():
         for coord, text in sorted(built_wiki.items()):
             title = text.split("\n", 1)[0].lstrip("# ").strip()
             path = "/wiki/" if coord == "1.1.1/1.1.1/1.1.1" else f"/wiki/{slug(title)}"
-            rr = subprocess.run(["curl", "-s", "-o", "/dev/null", "-w", "%{http_code}",
+            rr = subprocess.run(["curl", "-sL", "-o", "/dev/null", "-w", "%{http_code}",
                                  f"https://fox.phext.io{path}"], capture_output=True, text=True)
             if rr.stdout != "200":
                 bad.append(f"{path} -> {rr.stdout}")
