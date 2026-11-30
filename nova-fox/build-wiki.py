@@ -247,6 +247,8 @@ Foxes share the realms. Your pulse finds your friends and mends them — a pulse
 
 The Esc menu holds the game's settings — and Joy's book, where who has come home is written down (see Joy and the Homecoming). Settings also hold a sterner way to play, once you have chosen a home of your own (see Death Is Not the End).
 
+The start screen keeps a small shelf of earlier Nova Foxes, too — under Earlier Nova Foxes you can open the game as it was back then and play that day again, exactly as it was. For now the shelf holds just a couple; more will join it as more players arrive.
+
 There is nothing to remember to save. What is written stays written: the marks you carve, the breaks you make, everything you gather and earn. The world remembers.
 """
 
