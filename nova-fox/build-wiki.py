@@ -113,6 +113,7 @@ SHIPLOG = """# What's New
 
 Recent updates to the game, newest first — the same list the game shows on its start screen.
 
+- The world breathes now: every realm's sun sits where its own rift puts it, water stands in Delta Wood's river, and the winds of change drift through the air — the same wind for every fox at the same moment. And the sand shows its grains: every handful its own slight colour, a rare glint where the light catches.
 - The fox can dance now — and when another fox joins your realm, expect a welcome: a hello, a little dance, and a guide who knows the roads.
 - Monsters stand their ground and look the part: they face you, they flinch when struck, and your strikes land with weight. Health shows above a monster while you fight it.
 - Crossings feel like part of the world: every realm greets you with its own arrival words, in its own voice.
@@ -124,9 +125,7 @@ Recent updates to the game, newest first — the same list the game shows on its
 
 ## On its way
 
-- Weather with a memory: suns that sit differently in every realm, water in Delta Wood's river, and the winds of change moving through the air.
 - Every hop and landing with its own sound, priced by the ground beneath it.
-- Sand with grains: no two handfuls quite the same colour in the light.
 - The Atlas and the chemistry of blocks — see their pages. The world is being shaped to be discoverable.
 """
 
@@ -267,7 +266,7 @@ Eleven realms, each with its own ground, weather, and mood. Press M in the game 
 - **Plain View** — the plain-spoken realm.
 - **Trust Fall** — red-rock country, towering and layered — and silent: the one realm with no music, by design.
 
-On its way: weather with a memory of place — a sun that sits differently in every realm, water standing in Delta Wood's river, and the winds of change drifting through the air, the same wind for every fox at the same moment.
+The weather has a memory of place: the sun sits differently in every realm, water stands in Delta Wood's river, and the winds of change drift through the air — the same wind for every fox at the same moment.
 
 And some doors are not on the map at all — they are tunes. See Tunes and Doors.
 """
