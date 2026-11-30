@@ -452,7 +452,7 @@ The Workshop is becoming the game's laboratory: the place where experiments are 
 
 That work is being shaped now. The room is ready; the experiments are coming.
 
-The benches will also make things, in time. The first crafted item already has its name: the **flux capacitor**, made at these tables. What it will take to make, and what it will do, are still being shaped — this page will say, when they are settled.
+The benches will also make things, in time. The first crafted item already has its name: the **flux capacitor**, made at these tables. What it does is settled now: it enables time travel — and the world's book 7, snapshots, written automatically before major events, is where that travel answers to. What it will take to make is still being shaped — this page will say, when it is settled.
 """
 
 ATLAS_PAGE = """# The Atlas
