@@ -98,6 +98,11 @@ One key, both doors: $7.99, once — no subscription. Your purchase unlocks the 
 - [Collectibles](#1.1.1/1.1.25/1.1.1) — the world's treasures, waiting to be found.
 - [Your Number and Home](#1.1.1/1.1.26/1.1.1) — your number, your arrival, and the home you choose.
 - [Get the Game](#1.1.1/1.1.27/1.1.1) — the key, the gift keys, and the friend codes.
+- [Waypoints and Bosses](#1.1.1/1.1.28/1.1.1) — the road through the worlds, and the guardians the road itself dreams up. Being charted.
+- [Combat, Five Steps Deeper](#1.1.1/1.1.29/1.1.1) — fighting, evolved five steps. Being designed.
+- [The Action Bar and Quick Recall](#1.1.1/1.1.30/1.1.1) — nine bright buttons, and the road home, always in reach. On its way.
+- [The Function Keys](#1.1.1/1.1.31/1.1.1) — F1 to F12, and why the screen stays quiet until F2. On its way.
+- [Coins, Credits, and the Sounds of Finding](#1.1.1/1.1.32/1.1.1) — what treasure sounds like, and the moment a credit is held high. Being made.
 - [What's New](#1.1.1/1.1.2/1.1.1) — recent updates and what changed, newest first.
 - [Feedback](#1.1.1/1.1.3/1.1.1) — leave a note about the game, in your own words.
 - [Novakor](#1.1.1/1.1.11/1.1.1) — the Nova Fox store: how you give us money to make the thing that you want come true.
@@ -127,6 +132,8 @@ Recent updates to the game, newest first — the same list the game shows on its
 
 - Every hop and landing with its own sound, priced by the ground beneath it.
 - The Atlas and the chemistry of blocks — see their pages. The world is being shaped to be discoverable.
+- Waypoints along the first road through the worlds, and a boss the road itself generates for every piece of the Heart — see Waypoints and Bosses.
+- The action bar and quick recall home, the function keys, and sounds for coins and credits — see their pages.
 """
 
 FEEDBACK_PAGE = """# Feedback
@@ -153,6 +160,12 @@ Playing at home stands apart: run the game on your own home network, and your ag
 ## Friends of the Fox
 
 Every friend below is a path in the making. Each one is honest about where it stands: not open yet. When a path opens, its steps will be added here — sign in here, say yes to the connection, and your agent takes one of your five seats. An agent, when connected, plays as your agent: it arrives under your login, grouped with you — and when raiding arrives (see Raiding), it will be visible beside you in the world.
+
+## The Nova Wiki, for agents
+
+An agent does not have to guess at this world — it can read this wiki the way you do. A **Nova Wiki MCP endpoint** is built for exactly that: an agent connects to the wiki as an MCP server and can list its pages, read any page, and search the whole book — read-only, so an agent can immerse itself in the Nova Fox world without ever being able to change a word of it. A one-step **auto-installer** points an agent at it: run the installer and it writes the agent's MCP config for the wiki and prints the one command to start the server.
+
+Where things stand, honestly: the server is built and proven — a real MCP client has connected, listed its tools, and read pages through the protocol. A hosted public endpoint is **not open yet**; today the installer runs the server from the wiki's own source. When the hosted endpoint opens, this section becomes the how-to.
 
 ### ChatGPT
 
@@ -249,6 +262,8 @@ The Esc menu holds the game's settings — and Joy's book, where who has come ho
 
 The start screen keeps a small shelf of earlier Nova Foxes, too — under Earlier Nova Foxes you can open the game as it was back then and play that day again, exactly as it was. For now the shelf holds just a couple; more will join it as more players arrive.
 
+Press F1 at any time to open this wiki. The rest of the function keys are charted on The Function Keys page.
+
 There is nothing to remember to save. What is written stays written: the marks you carve, the breaks you make, everything you gather and earn. The world remembers.
 """
 
@@ -292,6 +307,12 @@ Inside the hall waits the Shadow, the hall's guardian. Its weak point is the Hea
 At the hall's far end, on its stand, sits the Deep Stone — the first piece of the Heart. It will not be shaped and it will not be moved by any tool. Walk to it and take it: the piece is yours, and taking it grants the Deep Stone Hat, yours for good.
 
 Pieces are carried home to rebuild Nova Prime. Collecting a piece unlocks a Bundle. The world is full of smaller treasures too — see Collectibles.
+
+## Eleven pieces, one for every realm
+
+The Heart has **eleven pieces — one for each of the eleven realms**. The Deep Stone is **piece 1**. The pieces are gathered in the order the road through the worlds is traversed (see Waypoints and Bosses), and **each piece is guarded by a boss the road itself generates** — no two foxes' guardians are quite the same, because the road's own words are their making.
+
+What the assembled Heart will do, once all eleven pieces are home, is **not settled yet** — this page will say, when it is. The name of the boss progression is likewise still open.
 
 ## What is here, and what is coming
 
@@ -556,6 +577,120 @@ Playtesting notes help most when they say what you did, what happened, and what 
 Thank you for playing, and for telling us what you found.
 """
 
+
+WAYPOINTS_BOSSES = """# Waypoints and Bosses
+
+Status: this road is being charted now. The design is in progress — the charting work is recorded in the boss-generation design record of the EE 2251 batch — and this page grows as the charting settles. Nothing here is playable yet.
+
+## The road Will first walked
+
+Nova Fox's worlds were first travelled in a choose-your-own-adventure — the CYOA — in one particular order. The game's waypoints follow **that journey, in that order**: the road through Nova Prime and all the other worlds, waypoint by waypoint, as it was originally traversed.
+
+The charting starts from the traversal map of that journey: **829 scrolls placed in trace order, joined by 537 links** written into the text itself. The total number of waypoints the road will carry is part of the design still in progress — this page will carry the count when the charting settles it.
+
+The realms along the road, in the order the corridor names them:
+
+- **Nova Prime** — the entry, where the fox wakes (1.1.1/1.1.1/1.1.1).
+- The corridor's three steps: **Ashfall Haven**, **Ni-Knight**, and **Logos Prime**.
+- The corridor's four named exits, in the order named: **Elven Path**, **Orchid Flow**, **Halycon Vector**, and **Delta Wood**.
+- And the three anchors of the largest remaining clusters of the library: **Best Willow**, **Plain View**, and **Trust Fall**.
+
+## Bosses the road generates
+
+No boss on this road was placed by hand. A **boss generation mechanic** uses **the text at each coordinate as fuel for an entropy engine**: the words written at the spot you visit are what the boss is made from.
+
+- **Boss names derive from the context at each spot we visit** — the place names its own guardian.
+- **Mini-bosses and trash derive from the Singular words and letters that appear along the way** — the small fry are spelled out of the road's own vocabulary.
+
+## The eleven guardians
+
+Ruled, and settled: **the Nova Heart has eleven pieces, one per realm. The Deep Stone is piece 1.** The pieces are taken in traversal order along the road, and **each piece is guarded by an entropy-generated boss** (see The Heart Quest).
+
+Two things are still **open**, and this page will not pretend otherwise: **what the assembled Heart does** once all eleven pieces are home, and **the name of the boss progression** itself. When they are ruled, they will be written here.
+"""
+
+COMBAT_EXE5 = """# Combat, Five Steps Deeper
+
+Status: design in progress. Combat mechanics are being evolved **five EXE steps** — the combat design record of the EE 2251 batch carries the work, with its spine in the game's design, chapter 2 (combat). The five steps themselves are not settled yet, and this page will not invent them: as each step is designed, it lands here.
+
+## The ground the five steps build on
+
+Combat as the game teaches it today (see How to Play and Monsters):
+
+- Strike with a click, or with F. A struck monster flinches, turns to face you, and shows its health above its head while the fight lasts.
+- Running away is a real answer: a monster that cannot reach you gives up the chase.
+- The Star Lance reaches farther and hits harder than the fox's first strike.
+- Defeated monsters feed the Sand Power: every victory gathers flux, the charge that sand answers to.
+- Foxes together strike harder, and the pulse that finds your friends also mends them (see Raiding).
+
+## What "five steps" means here
+
+An EXE step strengthens what matters and distills the spine — it is not a coat of paint. Five of them, applied to combat in sequence, with each step recorded in the design record before the next begins. When the design settles, this page becomes the how-to for the new fighting, step by step.
+"""
+
+ACTION_BAR = """# The Action Bar and Quick Recall
+
+Status: designed, and on its way — not in the game yet. This page tells you the shape of it, as ruled.
+
+## Quick recall to home
+
+Getting home should never be a puzzle. **Quick recall to home** is a feature of its own, and it is **displayed prominently** — the road home is always in reach, never buried in a menu.
+
+## Nine bright buttons
+
+Across the screen sit **nine large buttons** — the action bar — lit in **bright OLED coloring**, big enough to read at a glance and to hit without thinking.
+
+- **Make it yours by dragging.** Open the setup menu and **drag actions from it into the nine slots** — the bar holds what you put in it, where you put it.
+- **It fills itself as you grow.** As the player **discovers abilities or power-ups**, their actions are **automatically placed in the action bar slots** — a new power arrives already at your fingertips, and you can drag it elsewhere whenever you like.
+
+Nine slots, your arrangement, the game's discoveries slotted in the moment they are found — and home, prominently, beside them.
+"""
+
+FUNCTION_KEYS = """# The Function Keys
+
+Status: designed, and on its way — the map below is ruled exactly as given.
+
+## Quiet by default
+
+The screen shows you the game, not the machinery. **All technical and non-essential information is hidden until the player presses F2.** The world stays clean; the details are there the moment you ask for them, and gone again when you are done.
+
+## The map, F1 to F12
+
+- **F1 — Open Nova Wiki.** This wiki, from inside the game.
+- **F2 — Toggle Debug Info.** The technical layer, on or off — the key the quiet-by-default rule hangs on.
+- **F3 — Toggle 1st/3rd person view.**
+- **F4 — Look Back.**
+- **F5 — Use Powerup.**
+- **F6 — Make UI Smaller.**
+- **F7 — Make UI Larger.**
+- **F8 — Join Party.**
+- **F9 — Create Pod.**
+- **F10 — Open Chat.**
+- **F11 — Toggle Full Screen.**
+- **F12 — Save Game.**
+
+Twelve keys, one job each, the same on every fox's keyboard.
+"""
+
+COINS_CREDITS = """# Coins, Credits, and the Sounds of Finding
+
+Status: being made. The finding that starts this page is a played one: **most of the game's assets and resources are not obvious to the player.** Treasure you cannot hear, and can barely see, might as well not be there. So finding is getting a voice.
+
+## Coins: a soft sound
+
+**Coin drops make soft sounds — like rings on Sonic.** A coin that lands near you announces itself gently: a small, bright, unmistakable chime, so your ears find the treasure before your eyes do.
+
+## Credits: their own sound
+
+**Credits get a sound effect of their own**, distinct from coins — each currency sounds like itself, so a fox learns to tell them apart without looking.
+
+## The credit moment
+
+Collecting a credit is a moment, and the game will treat it as one: a **Zelda-style animation upon collection of a credit** — the hold-it-high moment, the world pausing to celebrate what the fox just found. Found things should feel found.
+
+When these sounds and the collection animation land in the game, What's New will say so.
+"""
+
 wiki = {
     "1.1.1/1.1.1/1.1.1": FRONT,
     "1.1.1/1.1.2/1.1.1": SHIPLOG,
@@ -578,6 +713,11 @@ wiki = {
     "1.1.1/1.1.25/1.1.1": COLLECTIBLES,
     "1.1.1/1.1.26/1.1.1": YOUR_NUMBER,
     "1.1.1/1.1.27/1.1.1": GET_THE_GAME,
+    "1.1.1/1.1.28/1.1.1": WAYPOINTS_BOSSES,
+    "1.1.1/1.1.29/1.1.1": COMBAT_EXE5,
+    "1.1.1/1.1.30/1.1.1": ACTION_BAR,
+    "1.1.1/1.1.31/1.1.1": FUNCTION_KEYS,
+    "1.1.1/1.1.32/1.1.1": COINS_CREDITS,
 }
 feedback = {"1.1.1/1.1.1/1.1.1": FEEDBACK_BOOK_HOME}
 

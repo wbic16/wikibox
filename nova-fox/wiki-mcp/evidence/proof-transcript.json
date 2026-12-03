@@ -1,0 +1,137 @@
+{
+  "server": "nova-wiki-mcp",
+  "transport": "stdio NDJSON JSON-RPC",
+  "calls": [
+    {
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "2024-11-05",
+        "capabilities": {},
+        "clientInfo": {
+          "name": "nova-wiki-proof-client",
+          "version": "0.1.0"
+        }
+      },
+      "result": {
+        "protocolVersion": "2024-11-05",
+        "capabilities": {
+          "tools": {}
+        },
+        "serverInfo": {
+          "name": "nova-wiki-mcp",
+          "version": "0.1.0"
+        }
+      },
+      "error": null
+    },
+    {
+      "method": "tools/list",
+      "params": {},
+      "result": {
+        "tools": [
+          {
+            "name": "wiki_list_pages",
+            "description": "List every page in the Nova Wiki: title, slug, and phext coordinate. Start here to immerse yourself in the Nova Fox world.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {},
+              "additionalProperties": false
+            }
+          },
+          {
+            "name": "wiki_read_page",
+            "description": "Read one Nova Wiki page in full, by slug (e.g. 'the-realms'), by phext coordinate (e.g. '1.1.1/1.1.14/1.1.1'), or by exact title. Omit all arguments to read the front page.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "slug": {
+                  "type": "string",
+                  "description": "Page slug, as returned by wiki_list_pages"
+                },
+                "coord": {
+                  "type": "string",
+                  "description": "Phext coordinate of the scroll"
+                },
+                "title": {
+                  "type": "string",
+                  "description": "Exact page title"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          {
+            "name": "wiki_search",
+            "description": "Search the full text of every Nova Wiki page for a word or phrase. Returns matching pages with the matching lines.",
+            "inputSchema": {
+              "type": "object",
+              "properties": {
+                "query": {
+                  "type": "string",
+                  "description": "Word or phrase to search for (case-insensitive)"
+                }
+              },
+              "required": [
+                "query"
+              ],
+              "additionalProperties": false
+            }
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "method": "tools/call",
+      "params": {
+        "name": "wiki_list_pages",
+        "arguments": {}
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "[\n  {\n    \"title\": \"Nova Fox Wiki\",\n    \"slug\": \"(front page)\",\n    \"coord\": \"1.1.1/1.1.1/1.1.1\"\n  },\n  {\n    \"title\": \"What's New\",\n    \"slug\": \"whats-new\",\n    \"coord\": \"1.1.1/1.1.2/1.1.1\"\n  },\n  {\n    \"title\": \"Feedback\",\n    \"slug\": \"feedback\",\n    \"coord\": \"1.1.1/1.1.3/1.1.1\"\n  },\n  {\n    \"title\": \"Bring Your Agent\",\n    \"slug\": \"bring-your-agent\",\n    \"coord\": \"1.1.1/1.1.4/1.1.1\"\n  },\n  {\n    \"title\": \"Novakor\",\n    \"slug\": \"novakor\",\n    \"coord\": \"1.1.1/1.1.11/1.1.1\"\n  },\n  {\n    \"title\": \"Raiding\",\n    \"slug\": \"raiding\",\n    \"coord\": \"1.1.1/1.1.12/1.1.1\"\n  },\n  {\n    \"title\": \"How to Play\",\n    \"slug\": \"how-to-play\",\n    \"coord\": \"1.1.1/1.1.13/1.1.1\"\n  },\n  {\n    \"title\": \"The Realms\",\n    \"slug\": \"the-realms\",\n    \"coord\": \"1.1.1/1.1.14/1.1.1\"\n  },\n  {\n    \"title\": \"The Heart Quest\",\n    \"slug\": \"the-heart-quest\",\n    \"coord\": \"1.1.1/1.1.15/1.1.1\"\n  },\n  {\n    \"title\": \"Joy and the Homecoming\",\n    \"slug\": \"joy-and-the-homecoming\",\n    \"coord\": \"1.1.1/1.1.16/1.1.1\"\n  },\n  {\n    \"title\": \"Tunes and Doors\",\n    \"slug\": \"tunes-and-doors\",\n    \"coord\": \"1.1.1/1.1.17/1.1.1\"\n  },\n  {\n    \"title\": \"Death Is Not the End\",\n    \"slug\": \"death-is-not-the-end\",\n    \"coord\": \"1.1.1/1.1.18/1.1.1\"\n  },\n  {\n    \"title\": \"Monsters\",\n    \"slug\": \"monsters\",\n    \"coord\": \"1.1.1/1.1.19/1.1.1\"\n  },\n  {\n    \"title\": \"Quest Givers\",\n    \"slug\": \"quest-givers\",\n    \"coord\": \"1.1.1/1.1.20/1.1.1\"\n  },\n  {\n    \"title\": \"Sand and Glass\",\n    \"slug\": \"sand-and-glass\",\n    \"coord\": \"1.1.1/1.1.21/1.1.1\"\n  },\n  {\n    \"title\": \"The Workshop\",\n    \"slug\": \"the-workshop\",\n    \"coord\": \"1.1.1/1.1.22/1.1.1\"\n  },\n  {\n    \"title\": \"The Atlas\",\n    \"slug\": \"the-atlas\",\n    \"coord\": \"1.1.1/1.1.23/1.1.1\"\n  },\n  {\n    \"title\": \"The Chemistry of Blocks\",\n    \"slug\": \"the-chemistry-of-blocks\",\n    \"coord\": \"1.1.1/1.1.24/1.1.1\"\n  },\n  {\n    \"title\": \"Collectibles\",\n    \"slug\": \"collectibles\",\n    \"coord\": \"1.1.1/1.1.25/1.1.1\"\n  },\n  {\n    \"title\": \"Your Number and Home\",\n    \"slug\": \"your-number-and-home\",\n    \"coord\": \"1.1.1/1.1.26/1.1.1\"\n  },\n  {\n    \"title\": \"Get the Game\",\n    \"slug\": \"get-the-game\",\n    \"coord\": \"1.1.1/1.1.27/1.1.1\"\n  },\n  {\n    \"title\": \"Waypoints and Bosses\",\n    \"slug\": \"waypoints-and-bosses\",\n    \"coord\": \"1.1.1/1.1.28/1.1.1\"\n  },\n  {\n    \"title\": \"Combat, Five Steps Deeper\",\n    \"slug\": \"combat-five-steps-deeper\",\n    \"coord\": \"1.1.1/1.1.29/1.1.1\"\n  },\n  {\n    \"title\": \"The Action Bar and Quick Recall\",\n    \"slug\": \"the-action-bar-and-quick-recall\",\n    \"coord\": \"1.1.1/1.1.30/1.1.1\"\n  },\n  {\n    \"title\": \"The Function Keys\",\n    \"slug\": \"the-function-keys\",\n    \"coord\": \"1.1.1/1.1.31/1.1.1\"\n  },\n  {\n    \"title\": \"Coins, Credits, and the Sounds of Finding\",\n    \"slug\": \"coins-credits-and-the-sounds-of-finding\",\n    \"coord\": \"1.1.1/1.1.32/1.1.1\"\n  }\n]"
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "method": "tools/call",
+      "params": {
+        "name": "wiki_read_page",
+        "arguments": {
+          "slug": "waypoints-and-bosses"
+        }
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"title\": \"Waypoints and Bosses\",\n  \"slug\": \"waypoints-and-bosses\",\n  \"coord\": \"1.1.1/1.1.28/1.1.1\",\n  \"text\": \"# Waypoints and Bosses\\n\\nStatus: this road is being charted now. The design is in progress — the charting work is recorded in the boss-generation design record of the EE 2251 batch — and this page grows as the charting settles. Nothing here is playable yet.\\n\\n## The road Will first walked\\n\\nNova Fox's worlds were first travelled in a choose-your-own-adventure — the CYOA — in one particular order. The game's waypoints follow **that journey, in that order**: the road through Nova Prime and all the other worlds, waypoint by waypoint, as it was originally traversed.\\n\\nThe charting starts from the traversal map of that journey: **829 scrolls placed in trace order, joined by 537 links** written into the text itself. The total number of waypoints the road will carry is part of the design still in progress — this page will carry the count when the charting settles it.\\n\\nThe realms along the road, in the order the corridor names them:\\n\\n- **Nova Prime** — the entry, where the fox wakes (1.1.1/1.1.1/1.1.1).\\n- The corridor's three steps: **Ashfall Haven**, **Ni-Knight**, and **Logos Prime**.\\n- The corridor's four named exits, in the order named: **Elven Path**, **Orchid Flow**, **Halycon Vector**, and **Delta Wood**.\\n- And the three anchors of the largest remaining clusters of the library: **Best Willow**, **Plain View**, and **Trust Fall**.\\n\\n## Bosses the road generates\\n\\nNo boss on this road was placed by hand. A **boss generation mechanic** uses **the text at each coordinate as fuel for an entropy engine**: the words written at the spot you visit are what the boss is made from.\\n\\n- **Boss names derive from the context at each spot we visit** — the place names its own guardian.\\n- **Mini-bosses and trash derive from the Singular words and letters that appear along the way** — the small fry are spelled out of the road's own vocabulary.\\n\\n## The eleven guardians\\n\\nRuled, and settled: **the Nova Heart has eleven pieces, one per realm. The Deep Stone is piece 1.** The pieces are taken in traversal order along the road, and **each piece is guarded by an entropy-generated boss** (see The Heart Quest).\\n\\nTwo things are still **open**, and this page will not pretend otherwise: **what the assembled Heart does** once all eleven pieces are home, and **the name of the boss progression** itself. When they are ruled, they will be written here.\\n\"\n}"
+          }
+        ]
+      },
+      "error": null
+    },
+    {
+      "method": "tools/call",
+      "params": {
+        "name": "wiki_search",
+        "arguments": {
+          "query": "eleven pieces"
+        }
+      },
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"query\": \"eleven pieces\",\n  \"count\": 2,\n  \"pages\": [\n    {\n      \"title\": \"The Heart Quest\",\n      \"slug\": \"the-heart-quest\",\n      \"coord\": \"1.1.1/1.1.15/1.1.1\",\n      \"matches\": [\n        \"## Eleven pieces, one for every realm\",\n        \"The Heart has **eleven pieces — one for each of the eleven realms**. The Deep Stone is **piece 1**. The pieces are gathered in the order the road through the worlds is traversed (see Waypoints and Bosses), and **each piece is guarded by a boss the road itself generates** — no two foxes' guardians are quite the same, because the road's own words are their making.\",\n        \"What the assembled Heart will do, once all eleven pieces are home, is **not settled yet** — this page will say, when it is. The name of the boss progression is likewise still open.\"\n      ]\n    },\n    {\n      \"title\": \"Waypoints and Bosses\",\n      \"slug\": \"waypoints-and-bosses\",\n      \"coord\": \"1.1.1/1.1.28/1.1.1\",\n      \"matches\": [\n        \"Ruled, and settled: **the Nova Heart has eleven pieces, one per realm. The Deep Stone is piece 1.** The pieces are taken in traversal order along the road, and **each piece is guarded by an entropy-generated boss** (see The Heart Quest).\",\n        \"Two things are still **open**, and this page will not pretend otherwise: **what the assembled Heart does** once all eleven pieces are home, and **the name of the boss progression** itself. When they are ruled, they will be written here.\"\n      ]\n    }\n  ]\n}"
+          }
+        ]
+      },
+      "error": null
+    }
+  ]
+}
