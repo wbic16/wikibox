@@ -586,7 +586,9 @@ Status: this road is being charted now. The design is in progress — the charti
 
 Nova Fox's worlds were first travelled in a choose-your-own-adventure — the CYOA — in one particular order. The game's waypoints follow **that journey, in that order**: the road through Nova Prime and all the other worlds, waypoint by waypoint, as it was originally traversed.
 
-The charting starts from the traversal map of that journey: **829 scrolls placed in trace order, joined by 537 links** written into the text itself. The total number of waypoints the road will carry is part of the design still in progress — this page will carry the count when the charting settles it.
+The charting starts from the traversal map of that journey: **829 scrolls placed in trace order, joined by 537 links** written into the text itself. The charting has settled the count: **the road carries 421 waypoints.**
+
+The counting rule: a placed scroll is a waypoint if it carries at least one of the 537 in-text coordinate links, or it is a realm anchor of record. By that rule — **414** scrolls carry at least one link; **3** more are realm anchors standing inside the CYOA with no links of their own (Plain View, Trust Fall, Best Willow); and **4** more are the corridor's named exits, realm anchors with no placed scroll of their own (Elven Path, Orchid Flow, Halycon Vector, Delta Wood). 414 + 3 + 4 = **421**. The other **412** placed scrolls are the library the road runs through — fuel for the entropy engine, not turning points.
 
 The realms along the road, in the order the corridor names them:
 
@@ -606,12 +608,34 @@ No boss on this road was placed by hand. A **boss generation mechanic** uses **t
 
 Ruled, and settled: **the Nova Heart has eleven pieces, one per realm. The Deep Stone is piece 1.** The pieces are taken in traversal order along the road, and **each piece is guarded by an entropy-generated boss** (see The Heart Quest).
 
+The Heart piece order — the realms in the order their pieces are taken:
+
+1. **Nova Prime** — the Deep Stone, piece 1.
+2. **Plain View**
+3. **Trust Fall**
+4. **Ashfall Haven**
+5. **Ni-Knight**
+6. **Logos Prime**
+7. **Elven Path**
+8. **Orchid Flow**
+9. **Halycon Vector**
+10. **Delta Wood**
+11. **Best Willow**
+
 Two things are still **open**, and this page will not pretend otherwise: **what the assembled Heart does** once all eleven pieces are home, and **the name of the boss progression** itself. When they are ruled, they will be written here.
 """
 
 COMBAT_EXE5 = """# Combat, Five Steps Deeper
 
-Status: design in progress. Combat mechanics are being evolved **five EXE steps** — the combat design record of the EE 2251 batch carries the work, with its spine in the game's design, chapter 2 (combat). The five steps themselves are not settled yet, and this page will not invent them: as each step is designed, it lands here.
+Status: design in progress. Combat mechanics are being evolved **five EXE steps** — the combat design record of the EE 2251 batch carries the work, with its spine in the game's design, chapter 2 (combat). The design pass has named the five steps (below); the names are **DERIVED** and stand here for Will's correction, not as rulings.
+
+## The five steps
+
+1. **CX5-1 — The Blow Lands**
+2. **CX5-2 — The Threat Presents**
+3. **CX5-3 — The Hit You Take Is Readable**
+4. **CX5-4 — The Fox Fights On Its Own, As Ruled**
+5. **CX5-5 — The Fight Pays, and the Boss Is Its Exam**
 
 ## The ground the five steps build on
 
